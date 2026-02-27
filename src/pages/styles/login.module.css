@@ -1,0 +1,89 @@
+.loginContainer{
+    background-color: black;
+    color: antiquewhite;
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image{
+    background: red;
+    height: 100vh;
+    width: 50vw;
+   
+}
+
+.image p {
+   font-size: 2.5rem;
+   color: antiquewhite;
+   position: absolute;
+   bottom: 10vh;
+}
+
+.image p::highlight{
+    color: black;
+}
+
+.formContainer{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.formContainer form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 50vw;
+}
+
+.formContainer form input{
+    background-color: #292929;
+    border: none;
+    border-radius: 0.2rem;
+    padding: 0.7rem 0.2rem;
+    margin: 1rem;
+    color: antiquewhite;
+    
+}
+
+.formContainer form input::placeholder{
+    color: antiquewhite;
+    cursor: pointer;
+}
+
+
+.formContainer form .check{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.error{
+    color: red;
+    font-size: 0.8rem ;
+    font-weight: 300;
+    margin-top: 0.5rem;
+}
+
+button{
+   width: 180px;
+   height: 30px;
+   border-radius: 1rem;
+   background: green;
+   color: antiquewhite;
+}
+
+input[type="checkbox"]{
+   accent-color: green;
+}
+
+h2{
+    color: green;
+    font-style: oblique;
+}
